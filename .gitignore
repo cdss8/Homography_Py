@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+
+# Environments
+.venv/
+*.venv/
+/.venv/
+venv/
+ENV/
+
+# Py cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store

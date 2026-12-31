@@ -1,6 +1,5 @@
 """
     Indidvidual Project Research
-    Juan Manuel Sialo 
     MSC - Parallel Image Procesing 
 """
 
